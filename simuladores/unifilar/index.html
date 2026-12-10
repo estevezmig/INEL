@@ -257,7 +257,7 @@ function draw(){
  const busStart=Math.min(igaX,...ranges.map(r=>r.mid)),busEnd=S.spd?spdX:Math.max(igaX,...ranges.map(r=>r.mid));
  t+=line(busStart,busY,busEnd,busY,1.5);
  if(S.spd){t+=spdSym(spdX,busY);
- t+=txt(spdX+88,282,'Protección',12)+txt(spdX+84,298,'contra',12)+txt(spdX+84,314,'sobretensiones',12)+txt(spdX+84,331,S.spdname==='both'?'permanentes + transitorias':'transitorias',11);}
+ t+=txt(spdX+42,229,'Protección',12)+txt(spdX+42,245,'contra',12)+txt(spdX+42,261,'sobretensiones',12)+txt(spdX+42,278,S.spdname==='both'?'permanentes + transitorias':'transitorias',11);}
  for(let k=0;k<ranges.length;k++){
   const r=ranges[k],x=r.mid;
   // Esquema 4a: ramal C13 con PIA primero y diferencial exclusivo a continuacion.
